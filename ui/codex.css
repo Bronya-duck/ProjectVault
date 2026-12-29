@@ -1,0 +1,20 @@
+.cxBanner{display:flex;align-items:center;justify-content:space-between;padding:19px 23px;width:100%;text-align:left;margin:0 0 20px;gap:10px;background:linear-gradient(110deg,#fafffd,#e9f6f2);border:1px solid #c9e6de}
+.cxBanner:hover{border-color:#74b5a7}
+.cxBanner .vicon{background:#087e69;margin-right:6px}
+.cxBanner h3{margin-bottom:2px}
+.cxBanner .pill{padding:2px 8px;font-size:11px;margin-left:5px}
+.cxBanner .green{font-size:13px}
+.cxCards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin:17px 0}
+.cxCards .panel{padding:18px 20px}.cxCards strong{display:block;font-size:clamp(20px,1.95vw,32px);line-height:1.65;letter-spacing:-.5px}
+.cxCards .panel:first-child{background:linear-gradient(125deg,#0c403d,#157b6d);color:#fff}
+.cxCards .panel:first-child .dim,.cxCards .panel:first-child small{color:#d9f2ea}
+.cxNote{margin:0 0 20px;background:#e8f1f1}.cxTabs{gap:4px}
+.cxTabs button{padding:7px 11px;color:#586868;font-weight:500;border-radius:8px;font-size:13px}
+.cxTabs .on,.cxTabs button:hover{color:#09745d;background:#e3f4ef}
+.cxRow{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(70px,.6fr) 68px 90px 85px 18px;gap:14px;width:100%;align-items:center;text-align:left;border-top:1px solid #edf1f1;padding:14px 23px;font-size:13px}.cxRow .vicon{width:35px;height:35px;border-radius:10px}
+.cxRow .row{min-width:0}.cxRow.thead{padding-block:10px;font-size:12px}
+.cxRow:hover:not(.thead),.cxJump:hover{background:#f7faf9}
+.cxJump{width:100%;padding:11px 4px;text-align:left;border-top:1px solid var(--line)}
+.cxFoot{padding:13px 22px}
+@media(max-width:1180px){.cxCards .panel{padding:15px}.cxRow{gap:9px;padding-inline:15px}.cxCards{gap:10px}.cxTabs button{padding-inline:8px}}
+

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<OutputType>Exe</OutputType><TargetFramework>net10.0-windows</TargetFramework>
+<ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+<AssemblyName>ProjectVault.Check</AssemblyName>
+<Version>1.0.0</Version>
+<Authors>Bronya-duck</Authors>
+<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+<SelfContained>true</SelfContained>
+</PropertyGroup>
+<ItemGroup><Compile Include="../Scanner.cs" /><Compile Include="../Recovery.cs" /><Compile Include="../CodexIndex.cs" /><Compile Include="../Workspace.cs" /></ItemGroup>
+<ItemGroup><Compile Include="../Artifacts.cs" /><Compile Include="../Recognition.cs" /></ItemGroup>
+</Project>
